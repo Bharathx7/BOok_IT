@@ -1,10 +1,10 @@
 # BookIt
 
-BookIt is a full-stack turf/venue booking application that allows customers to browse venues, view available time slots, create and manage bookings, while providers manage their venues and availability and administrators manage the platform.
+BookIt is a full-stack venue booking application that allows customers to browse venues, view available time slots, create and manage bookings, while providers manage their venues and availability and administrators manage the platform.
 
-## Features
+# Features
 
-### Authentication & Authorization
+### Authentication & Authorization 
 - User registration and login
 - JWT authentication
 - Refresh token support
