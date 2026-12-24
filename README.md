@@ -1,6 +1,6 @@
 # BookIt
 
-BookIt is a full-stack venue booking application that allows customers to browse venues, view available time slots, create and manage bookings, while providers manage their venues and availability and administrators manage the platform.
+BookIt is a full-stack venue (TURF) booking application that allows customers to browse venues, view available time slots, create and manage bookings, while providers manage their venues and availability and administrators manage the platform.
 
 # Features
 
@@ -57,7 +57,7 @@ BookIt is a full-stack venue booking application that allows customers to browse
 - bcrypt password hashing
 - Centralized error handling
 
-## Tech Stack
+## Tech Stacks :
 
 ### Backend
 - Node.js
@@ -82,7 +82,7 @@ BookIt is a full-stack venue booking application that allows customers to browse
 - Tailwind CSS
 - Socket.io Client
 
-### Infrastructure
+### Infrastructure 
 - PostgreSQL
 - Docker / Docker Compose
 
